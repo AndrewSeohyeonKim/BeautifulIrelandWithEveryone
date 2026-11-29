@@ -1,7 +1,29 @@
 {
- "updated": "2026-11-28T20:04:04+00:00",
+ "updated": "2026-11-29T17:53:11+00:00",
  "profile": "https://www.instagram.com/ireland.sosik/",
  "posts": [
+  {
+   "id": "18111529181292748",
+   "url": "https://www.instagram.com/p/DgVM0TfIe0u/",
+   "kind": "album",
+   "date": "2026-11-29",
+   "cat": "뉴스, 교통",
+   "text": "Maynooth선, 월요일 11월 30일부터 임시 시간표 · 더블린 출퇴근 열차 14편이 Drumcond…",
+   "img": "images/insta/18111529181292748.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "18138200023672145",
+   "url": "https://www.instagram.com/p/DgVCKxkkQKx/",
+   "kind": "album",
+   "date": "2026-11-29",
+   "cat": "뉴스, 기상 경보",
+   "text": "월요일 새벽~낮 Galway·Kerry·Mayo Yellow 호우 경보",
+   "img": "images/insta/18138200023672145.jpg",
+   "w": 600,
+   "h": 800
+  },
   {
    "id": "18091766009301872",
    "url": "https://www.instagram.com/p/DgS8M5SjT_Q/",
@@ -87,28 +109,6 @@
    "cat": "여행, 항공",
    "text": "Cork~프랑스 페리와 Norse Atlantic이 멈추고, KLM과 Aer Lingus는 새 소식을 냈…",
    "img": "images/insta/18122808964759968.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18230961667329895",
-   "url": "https://www.instagram.com/p/DgPzTw4DbX5/",
-   "kind": "album",
-   "date": "2026-11-27",
-   "cat": "뉴스, 복지",
-   "text": "1월 복지 인상에서 빠진 것 · 크리스마스 보너스는 12월 7일 주",
-   "img": "images/insta/18230961667329895.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "17929352559205486",
-   "url": "https://www.instagram.com/p/DgPpAF9jWQR/",
-   "kind": "album",
-   "date": "2026-11-27",
-   "cat": "뉴스, 쇼핑",
-   "text": "Oliver Bonas, 내일 Jervis에 문 엽니다",
-   "img": "images/insta/17929352559205486.jpg",
    "w": 600,
    "h": 800
   }
