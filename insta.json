@@ -1,7 +1,18 @@
 {
- "updated": "2026-11-30T23:24:53+00:00",
+ "updated": "2026-12-01T16:07:19+00:00",
  "profile": "https://www.instagram.com/ireland.sosik/",
  "posts": [
+  {
+   "id": "18195575341409404",
+   "url": "https://www.instagram.com/p/DgZzbqzDViF/",
+   "kind": "album",
+   "date": "2026-12-01",
+   "cat": "생활, 맛집",
+   "text": "휴대폰을 맡기고 먹는 더블린 식당, Hey Annie가 Suffolk Street에 문을 열었습니다",
+   "img": "images/insta/18195575341409404.jpg",
+   "w": 600,
+   "h": 800
+  },
   {
    "id": "18124741207991445",
    "url": "https://www.instagram.com/p/DgYMU-WDXGQ/",
@@ -98,17 +109,6 @@
    "cat": "생활, 신규 오픈",
    "text": "Dún Laoghaire 공원 옆에 스페인 음식·문화 공간 Lucas @ the Park",
    "img": "images/insta/18607516942067127.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18122618200782528",
-   "url": "https://www.instagram.com/p/DgSfG-4DYrx/",
-   "kind": "album",
-   "date": "2026-11-28",
-   "cat": "뉴스, 이민",
-   "text": "IRP 카드가 만료돼도 12월~1월엔 출국하고 돌아올 수 있습니다",
-   "img": "images/insta/18122618200782528.jpg",
    "w": 600,
    "h": 800
   }
