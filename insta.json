@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-01T16:07:19+00:00",
+ "updated": "2026-12-02T13:53:16+00:00",
  "profile": "https://www.instagram.com/ireland.sosik/",
  "posts": [
+  {
+   "id": "17948277789368942",
+   "url": "https://www.instagram.com/p/DgcU9K1jYiJ/",
+   "kind": "album",
+   "date": "2026-12-02",
+   "cat": "공연, 티켓",
+   "text": "타이타닉 30주년, 3Arena 오케스트라 라이브 (2027년 2월 14일)",
+   "img": "images/insta/17948277789368942.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "17892367344688179",
+   "url": "https://www.instagram.com/p/DgauhKkjSnS/",
+   "kind": "album",
+   "date": "2026-12-01",
+   "cat": "뉴스, 쇼핑",
+   "text": "더블린 Smithfield의 이탈리아 식료품점 Little Italy가 50년 만에 문을 닫습니다",
+   "img": "images/insta/17892367344688179.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "17913685263571387",
+   "url": "https://www.instagram.com/p/DgacK6AjfI3/",
+   "kind": "album",
+   "date": "2026-12-01",
+   "cat": "뉴스, 패션",
+   "text": "디올, 12월 4일(금) 트리니티 롱룸에서 아일랜드 첫 쇼를 엽니다",
+   "img": "images/insta/17913685263571387.jpg",
+   "w": 600,
+   "h": 800
+  },
   {
    "id": "18195575341409404",
    "url": "https://www.instagram.com/p/DgZzbqzDViF/",
@@ -76,39 +109,6 @@
    "cat": "뉴스, 교통",
    "text": "Maynooth선, 월요일 11월 30일부터 임시 시간표 · 더블린 출퇴근 열차 14편이 Drumcond…",
    "img": "images/insta/18111529181292748.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18138200023672145",
-   "url": "https://www.instagram.com/p/DgVCKxkkQKx/",
-   "kind": "album",
-   "date": "2026-11-29",
-   "cat": "뉴스, 기상 경보",
-   "text": "월요일 새벽~낮 Galway·Kerry·Mayo Yellow 호우 경보",
-   "img": "images/insta/18138200023672145.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18091766009301872",
-   "url": "https://www.instagram.com/p/DgS8M5SjT_Q/",
-   "kind": "album",
-   "date": "2026-11-28",
-   "cat": "여행, 명소",
-   "text": "세계에서 가장 저평가된 명소 1위, Little Museum of Dublin",
-   "img": "images/insta/18091766009301872.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18607516942067127",
-   "url": "https://www.instagram.com/p/DgSkBBBDcS_/",
-   "kind": "album",
-   "date": "2026-11-28",
-   "cat": "생활, 신규 오픈",
-   "text": "Dún Laoghaire 공원 옆에 스페인 음식·문화 공간 Lucas @ the Park",
-   "img": "images/insta/18607516942067127.jpg",
    "w": 600,
    "h": 800
   }
