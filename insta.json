@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-06T17:10:56+00:00",
+ "updated": "2026-12-07T21:56:37+00:00",
  "profile": "https://www.instagram.com/ireland.sosik/",
  "posts": [
+  {
+   "id": "18137597635828247",
+   "url": "https://www.instagram.com/p/DgqC9OAku8p/",
+   "kind": "album",
+   "date": "2026-12-07",
+   "cat": "뉴스, 대학",
+   "text": "TU Dublin Tallaght 공학 9개 과정, 6년간 Engineers Ireland 인증 공백",
+   "img": "images/insta/18137597635828247.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "18020406611969239",
+   "url": "https://www.instagram.com/p/DgpvsXLDdIW/",
+   "kind": "album",
+   "date": "2026-12-07",
+   "cat": "꿀팁, 장보기",
+   "text": "€100 장 보면 €20 돌아오는 마트, 아일랜드 마트 5곳 포인트·할인 비교",
+   "img": "images/insta/18020406611969239.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "18038853335890656",
+   "url": "https://www.instagram.com/p/DgpINSbjWCY/",
+   "kind": "album",
+   "date": "2026-12-07",
+   "cat": "뉴스, 건강",
+   "text": "Wegovy 알약, 1월 1일부터 아일랜드 약국에",
+   "img": "images/insta/18038853335890656.jpg",
+   "w": 600,
+   "h": 800
+  },
   {
    "id": "18041918882845739",
    "url": "https://www.instagram.com/reel/DgnTJFeMGlN/",
@@ -76,39 +109,6 @@
    "cat": "투어",
    "text": "12월 더블린 워킹투어 + 초기 정착 Q&A",
    "img": "images/insta/17895233472619968.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18109492099983972",
-   "url": "https://www.instagram.com/p/Dgh_cA6DbG5/",
-   "kind": "album",
-   "date": "2026-12-04",
-   "cat": "뉴스, 더블린",
-   "text": "St Stephen’s Green 점심 노리는 갈매기, 사실은 30년 새 90% 줄어든 새입니다",
-   "img": "images/insta/18109492099983972.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "17910764484606239",
-   "url": "https://www.instagram.com/p/Dgf2p5pjSV9/",
-   "kind": "album",
-   "date": "2026-12-03",
-   "cat": "축제, 크리스마스",
-   "text": "더블린 Parnell Square의 움직이는 구유, 올해 70년째 무료로 열려요",
-   "img": "images/insta/17910764484606239.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18078855656753875",
-   "url": "https://www.instagram.com/p/DgfzneLDeVE/",
-   "kind": "album",
-   "date": "2026-12-03",
-   "cat": "꿀팁, 새 매장",
-   "text": "더블린 Westmoreland Street 옛 Bewley’s 자리에 Popeyes · 12월 4일 개점…",
-   "img": "images/insta/18078855656753875.jpg",
    "w": 600,
    "h": 800
   }
