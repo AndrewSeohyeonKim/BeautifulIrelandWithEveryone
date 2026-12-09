@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-08T20:28:26+00:00",
+ "updated": "2026-12-09T21:00:26+00:00",
  "profile": "https://www.instagram.com/ireland.sosik/",
  "posts": [
+  {
+   "id": "18138981208833827",
+   "url": "https://www.instagram.com/p/DgvSslsjfVx/",
+   "kind": "album",
+   "date": "2026-12-09",
+   "cat": "뉴스, 항공",
+   "text": "British Airways, 1월 12일부터 아일랜드~영국 노선 여권 필수",
+   "img": "images/insta/18138981208833827.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "18362597548268290",
+   "url": "https://www.instagram.com/p/DguyOvLDZOU/",
+   "kind": "album",
+   "date": "2026-12-09",
+   "cat": "뉴스, 이민·비자",
+   "text": "시민권 거주 요건 8년 법안, 정부가 공개를 승인했어요",
+   "img": "images/insta/18362597548268290.jpg",
+   "w": 600,
+   "h": 800
+  },
   {
    "id": "18118473833153833",
    "url": "https://www.instagram.com/p/DgssUB9DRYL/",
@@ -87,28 +109,6 @@
    "cat": "알기, 크리스마스",
    "text": "Late Late Toy Show, 아일랜드가 다 같이 보는 장난감 쇼",
    "img": "images/insta/18277789981305362.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18156494032547782",
-   "url": "https://www.instagram.com/p/DgkoN36DdA_/",
-   "kind": "album",
-   "date": "2026-12-05",
-   "cat": "축제, 공연",
-   "text": "Bruno Mars가 내년 6월 더블린 Aviva Stadium에 와요 · 선예매 등록은 일요일 밤까지",
-   "img": "images/insta/18156494032547782.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18443642347196738",
-   "url": "https://www.instagram.com/p/Dgka-Pgje0p/",
-   "kind": "album",
-   "date": "2026-12-05",
-   "cat": "뉴스, 여행",
-   "text": "더블린~상파울루 직항, 한 걸음 가까워졌습니다 · 아일랜드·브라질 항공협정 서명",
-   "img": "images/insta/18443642347196738.jpg",
    "w": 600,
    "h": 800
   }
