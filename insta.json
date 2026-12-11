@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-10T09:39:25+00:00",
+ "updated": "2026-12-11T03:30:00+00:00",
  "profile": "https://www.instagram.com/ireland.sosik/",
  "posts": [
+  {
+   "id": "18654841897050116",
+   "url": "https://www.instagram.com/p/Dgxq6c5jUBe/",
+   "kind": "album",
+   "date": "2026-12-10",
+   "cat": "리콜, 가전",
+   "text": "Hoover·Candy·Haier 빌트인 건조기 12개 모델, 사용 중지 권고",
+   "img": "images/insta/18654841897050116.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "18135194575889554",
+   "url": "https://www.instagram.com/p/Dgxd_owDRBu/",
+   "kind": "album",
+   "date": "2026-12-10",
+   "cat": "",
+   "text": "[교통, 시골버스 TFI Local Link, 이제 모든 노선에서 카드·폰으로 탭",
+   "img": "images/insta/18135194575889554.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "17981347692169553",
+   "url": "https://www.instagram.com/p/DgxEazGDYxk/",
+   "kind": "album",
+   "date": "2026-12-10",
+   "cat": "꿀팁, 저축",
+   "text": "이자 거의 없는 통장의 돈, 어디로 옮길까",
+   "img": "images/insta/17981347692169553.jpg",
+   "w": 600,
+   "h": 800
+  },
   {
    "id": "18109731626201546",
    "url": "https://www.instagram.com/p/DgvuK4UjSmB/",
@@ -78,39 +111,6 @@
    "img": "images/insta/18137597635828247.jpg",
    "w": 600,
    "h": 800
-  },
-  {
-   "id": "18020406611969239",
-   "url": "https://www.instagram.com/p/DgpvsXLDdIW/",
-   "kind": "album",
-   "date": "2026-12-07",
-   "cat": "꿀팁, 장보기",
-   "text": "€100 장 보면 €20 돌아오는 마트, 아일랜드 마트 5곳 포인트·할인 비교",
-   "img": "images/insta/18020406611969239.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18038853335890656",
-   "url": "https://www.instagram.com/p/DgpINSbjWCY/",
-   "kind": "album",
-   "date": "2026-12-07",
-   "cat": "뉴스, 건강",
-   "text": "Wegovy 알약, 1월 1일부터 아일랜드 약국에",
-   "img": "images/insta/18038853335890656.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18041918882845739",
-   "url": "https://www.instagram.com/reel/DgnTJFeMGlN/",
-   "kind": "video",
-   "date": "2026-12-06",
-   "cat": "이모저모",
-   "text": "[12월 둘째 주] 아일랜드 이모저모",
-   "img": "images/insta/18041918882845739.jpg",
-   "w": 600,
-   "h": 1067
   }
  ]
 }
