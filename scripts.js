@@ -575,6 +575,20 @@ window.inquireMusic = function () {
 })();
 
 // ============================================================
+// 9.5) 휴무 안내(.closure · .hero-notice) — data-until 날짜(더블린 시각 0시)부터 화면에서 지운다.
+//      안전장치일 뿐: 기간이 지나면 site_parts.CLOSURE=None 으로 HTML 에서 실제로 지울 것
+// ============================================================
+(function setupClosure() {
+  var els = document.querySelectorAll('[data-until]');
+  if (!els.length) return;
+  var today;
+  try { today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Dublin' }); } catch (e) { today = new Date().toISOString().slice(0, 10); }
+  Array.prototype.forEach.call(els, function (el) {
+    if (today >= el.getAttribute('data-until')) el.parentNode.removeChild(el);
+  });
+})();
+
+// ============================================================
 // 10) 홈 — 문의 메시지 만들기. 고른 값으로 카톡에 보낼 문장을 만들고, 보내기를 누르면 복사한다.
 // ============================================================
 (function setupComposer() {
@@ -618,7 +632,11 @@ window.inquireMusic = function () {
     label.textContent = s.unit;
     out.textContent = svcKey() === 'moving' ? (people === 2 ? '2인' : '1인') : people + '명';
     minus.disabled = people <= s.min; plus.disabled = people >= s.max;
-    hint.textContent = s.hint;
+    // 휴무 기간(site_parts.CLOSURE)을 고르면 안내로 바꾼다 — 기간이 지나 #closure 가 없으면 동작하지 않음
+    var cl = document.getElementById('closure');
+    var off = cl && /^\d{4}-\d{2}-\d{2}$/.test(dateEl.value) && dateEl.value >= '2026-12-21' && dateEl.value < cl.getAttribute('data-until');
+    hint.textContent = off ? '12월 21일부터 1월 19일까지는 한국 일정으로 운행하지 않습니다. 1월 20일 이후 날짜로 골라 주세요.' : s.hint;
+    hint.classList.toggle('is-warn', !!off);
     // 말풍선: 고른 값만 굵게
     var esc = function (t) { return String(t).replace(/[&<>]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]; }); };
     var unitText = svcKey() === 'moving' ? (people === 2 ? '2인 작업 (운반 인력 추가)' : '1인 작업') : people + '명';

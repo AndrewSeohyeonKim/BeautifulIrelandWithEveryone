@@ -1518,6 +1518,7 @@ body.page-home { padding-top: 0; }
 .hero-home .hero-inner > *:nth-child(3) { animation-delay: 0.16s; }
 .hero-home .hero-inner > *:nth-child(4) { animation-delay: 0.24s; }
 .hero-home .hero-inner > *:nth-child(5) { animation-delay: 0.32s; }
+.hero-home .hero-inner > *:nth-child(6) { animation-delay: 0.40s; }
 @media (min-width: 761px) and (max-width: 1100px) and (orientation: portrait) {
   .hero-home { min-height: 0; height: min(92svh, 1100px); }
   .hero-home .hero-media img { object-position: 68% 50%; }
@@ -2290,3 +2291,107 @@ body.page-guide-causeway header.hero::before { background-image: url('images/cau
   .guide-cta-btns .btn { flex: 1 1 100%; }
 }
 @media (prefers-reduced-motion: reduce) { .guide-card, .guide-card:hover { transition: none; transform: none; } }
+
+/* ============================================================
+   휴무 안내 (2026-12-13 — 12월 21일 ~ 1월 19일 한국 일정)
+   - 마크업은 site_parts.CLOSURE → sweep_shared.py 가 넣는다. 기간이 지나면 CLOSURE=None 으로 지우고 이 블록도 삭제.
+   - .closure: 히어로 바로 아래 따뜻한 띠 · 왼쪽 글, 오른쪽 운행 일정 막대(휴무 구간은 빗금)
+   - .hero-notice: 홈 히어로 안 한 줄 (알약 모양 금지 — 금색 왼쪽 선 + 옅은 네이비 바탕)
+   ============================================================ */
+.closure {
+  background: var(--accent-tint);
+  border-bottom: 1px solid var(--line);
+  padding: 40px 0 42px;
+}
+.closure-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 56px;
+  align-items: center;
+}
+.closure-kicker {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: 13px; font-weight: 700; letter-spacing: 0.02em;
+  color: var(--paper-gold);
+  margin-bottom: 8px;
+}
+.closure-kicker .ic { width: 16px; height: 16px; }
+.closure h2 {
+  font-size: clamp(21px, 2.2vw, 26px);
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: -0.025em;
+  color: var(--primary);
+  margin-bottom: 10px;
+  text-wrap: balance;
+}
+.closure-text p:not(.closure-kicker) { font-size: 15.5px; line-height: 1.75; color: var(--text); max-width: 36em; }
+.closure-link {
+  display: inline-flex; align-items: center; gap: 6px;
+  margin-top: 14px; min-height: 44px;
+  font-size: 15px; font-weight: 700; color: var(--primary);
+  text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 6px;
+}
+.closure-link .ic { width: 16px; height: 16px; transition: transform 0.2s var(--ease); }
+.closure-link:hover .ic { transform: translateX(3px); }
+
+.closure-line {
+  list-style: none; padding: 0; margin: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.1fr) minmax(0, 1fr);
+  gap: 6px;
+}
+.closure-line li { display: flex; flex-direction: column; min-width: 0; }
+.closure-line .cl-bar { display: block; height: 10px; border-radius: 2px; background: var(--primary); margin-bottom: 14px; }
+.closure-line li:first-child .cl-bar { border-radius: 5px 2px 2px 5px; }
+.closure-line li:last-child .cl-bar { border-radius: 2px 5px 5px 2px; }
+.closure-line .is-off .cl-bar {
+  background: repeating-linear-gradient(135deg, var(--accent) 0 5px, var(--accent-soft) 5px 10px);
+  box-shadow: inset 0 0 0 1px rgba(201, 169, 110, 0.55);
+}
+.closure-line b {
+  font-size: 16px; font-weight: 700; color: var(--primary);
+  font-variant-numeric: tabular-nums; letter-spacing: -0.01em; white-space: nowrap;
+}
+.closure-line li > span:not(.cl-bar) { font-size: 13px; color: var(--muted); margin-top: 2px; }
+.closure-line .is-off { text-align: center; }
+.closure-line .is-off b { color: var(--red-ink); }
+.closure-line li:last-child { text-align: right; }
+
+/* 홈 히어로 안 한 줄 */
+.hero-notice {
+  display: flex; width: fit-content; max-width: 100%; flex-wrap: wrap; align-items: baseline; gap: 2px 12px;
+  margin-bottom: 26px;
+  padding: 10px 16px 10px 14px;
+  border-left: 3px solid var(--accent);
+  border-radius: 2px 6px 6px 2px;
+  background: rgba(26, 41, 66, 0.5);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  color: #fff; font-size: 14.5px; line-height: 1.5;
+  transition: background 0.2s var(--ease);
+}
+.hero-notice, .hero-notice:hover { text-decoration: none; }
+.hero-notice b { font-weight: 700; color: #fff; }
+.hero-notice span { color: rgba(255, 255, 255, 0.84); }
+.hero-notice:hover { background: rgba(26, 41, 66, 0.68); }
+
+@media (max-width: 900px) {
+  .closure-inner { grid-template-columns: 1fr; gap: 26px; }
+}
+@media (max-width: 760px) {
+  .closure { padding: 32px 0 30px; }
+  .closure-text p:not(.closure-kicker) { font-size: 15px; }
+  .closure-line { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1fr); gap: 4px; }
+  .closure-line .cl-bar { margin-bottom: 10px; }
+  .closure-line b { font-size: 14px; }
+  .closure-line li > span:not(.cl-bar) { font-size: 12px; }
+  .hero-notice { flex-direction: column; gap: 0; font-size: 14px; margin-bottom: 20px; }
+  .hero-home .hero-inner { padding-top: calc(var(--nav-h) + 120px); }
+}
+@media print {
+  .closure { background: none; border: 1px solid #ccc; padding: 16px 0; }
+  .closure-link { display: none; }
+}
+
+/* 문의 메시지 만들기 — 휴무 기간 날짜를 고르면 안내 */
+.ask-hint.is-warn { color: var(--red-ink); font-weight: 500; }
