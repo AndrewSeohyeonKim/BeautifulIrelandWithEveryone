@@ -2395,3 +2395,4 @@ body.page-guide-causeway header.hero::before { background-image: url('images/cau
 
 /* 문의 메시지 만들기 — 휴무 기간 날짜를 고르면 안내 */
 .ask-hint.is-warn { color: var(--red-ink); font-weight: 500; }
+.field .hint.closure-hint, .closure-hint { color: var(--red-ink); font-weight: 500; margin-top: 6px; }

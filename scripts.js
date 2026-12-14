@@ -586,6 +586,16 @@ window.inquireMusic = function () {
   Array.prototype.forEach.call(els, function (el) {
     if (today >= el.getAttribute('data-until')) el.parentNode.removeChild(el);
   });
+  // 계산기 '희망 날짜' 칸(글자 입력) 아래에 휴무 기간 한 줄. 휴무 띠가 남아 있을 때만.
+  if (!document.getElementById('closure')) return;
+  ['pk-when', 'mv-when', 'tr-when'].forEach(function (id) {
+    var input = document.getElementById(id);
+    if (!input || !input.parentNode) return;
+    var note = document.createElement('div');
+    note.className = 'hint closure-hint';
+    note.textContent = '12월 21일부터 1월 19일까지는 한국 일정으로 운행하지 않습니다. 1월 20일 이후 날짜로 적어 주세요.';
+    input.parentNode.insertBefore(note, input.nextSibling);
+  });
 })();
 
 // ============================================================
