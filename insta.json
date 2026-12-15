@@ -1,7 +1,84 @@
 {
- "updated": "2026-12-13T02:56:17+00:00",
+ "updated": "2026-12-15T12:40:59+00:00",
  "profile": "https://www.instagram.com/ireland.sosik/",
  "posts": [
+  {
+   "id": "18138311221788089",
+   "url": "https://www.instagram.com/p/Dg97tOQklSF/",
+   "kind": "album",
+   "date": "2026-12-15",
+   "cat": "뉴스, 이민·비자",
+   "text": "아일랜드로 오는 이민 12% 줄고 인구는 늘었다",
+   "img": "images/insta/18138311221788089.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "18143953759554917",
+   "url": "https://www.instagram.com/p/Dg9wjoFjQTt/",
+   "kind": "album",
+   "date": "2026-12-15",
+   "cat": "뉴스, 학교",
+   "text": "Trinity College 사이버 보안 사고, 이번 주 시험은 예정대로",
+   "img": "images/insta/18143953759554917.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "18662634331058437",
+   "url": "https://www.instagram.com/p/Dg7l3tojRkK/",
+   "kind": "album",
+   "date": "2026-12-14",
+   "cat": "꿀팁, 무료",
+   "text": "맥도날드에서 크리스마스 선물을 공짜로 포장해 줍니다",
+   "img": "images/insta/18662634331058437.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "18216400375364805",
+   "url": "https://www.instagram.com/p/Dg7ajOZDbxv/",
+   "kind": "album",
+   "date": "2026-12-14",
+   "cat": "축제, 크리스마스",
+   "text": "St Patrick’s 대성당 점심 캐럴, 월~목 낮 1시",
+   "img": "images/insta/18216400375364805.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "18157807936546955",
+   "url": "https://www.instagram.com/reel/Dg7WTSnNJzv/",
+   "kind": "video",
+   "date": "2026-12-14",
+   "cat": "공지, 채널",
+   "text": "소식이와 칩스를 소개합니다",
+   "img": "images/insta/18157807936546955.jpg",
+   "w": 600,
+   "h": 1067
+  },
+  {
+   "id": "17909756277353855",
+   "url": "https://www.instagram.com/p/Dg7VQ7HjeWy/",
+   "kind": "album",
+   "date": "2026-12-14",
+   "cat": "공지, 채널",
+   "text": "아일랜드 소식에 새 친구 둘이 생겼습니다",
+   "img": "images/insta/17909756277353855.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "18363984649175242",
+   "url": "https://www.instagram.com/reel/Dg5zvuyNGZS/",
+   "kind": "video",
+   "date": "2026-12-13",
+   "cat": "이모저모",
+   "text": "[12월 셋째 주] 아일랜드 이모저모",
+   "img": "images/insta/18363984649175242.jpg",
+   "w": 600,
+   "h": 1067
+  },
   {
    "id": "18044978294835387",
    "url": "https://www.instagram.com/p/Dg3B-V3kn4N/",
@@ -32,83 +109,6 @@
    "cat": "뉴스, 지역",
    "text": "공항 옆 ALSAA 스포츠센터·수영장이 갑자기 문을 닫았어요",
    "img": "images/insta/18138603337744206.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18250856581314178",
-   "url": "https://www.instagram.com/p/Dg2cNhyjW0l/",
-   "kind": "album",
-   "date": "2026-12-12",
-   "cat": "뉴스, 사기",
-   "text": "Ryanair 승객 약 50만 명 정보 유출, 예약번호까지 아는 사칭 메일을 조심하세요",
-   "img": "images/insta/18250856581314178.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18089646329320323",
-   "url": "https://www.instagram.com/p/Dg2EaM3jVn5/",
-   "kind": "album",
-   "date": "2026-12-12",
-   "cat": "여행, 크리스마스",
-   "text": "골웨이 크리스마스 마켓, 세계 크리스마스 마켓 8위에 올랐어요",
-   "img": "images/insta/18089646329320323.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "17914893963309470",
-   "url": "https://www.instagram.com/p/Dg0RlPtDc6Q/",
-   "kind": "album",
-   "date": "2026-12-11",
-   "cat": "꿀팁, 에너지",
-   "text": "전기·가스 요금제, 그대로 두면 1년에 €395 손해일 수 있어요",
-   "img": "images/insta/17914893963309470.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "17973591267197758",
-   "url": "https://www.instagram.com/p/Dgz-7B9jT3q/",
-   "kind": "album",
-   "date": "2026-12-11",
-   "cat": "여행, 공항",
-   "text": "연말 비행기 타는 분 총정리: 붐비는 날 · 마지막 비행기 · Aer Lingus 투표",
-   "img": "images/insta/17973591267197758.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18019201095002400",
-   "url": "https://www.instagram.com/p/Dgz1-cbjTyl/",
-   "kind": "album",
-   "date": "2026-12-11",
-   "cat": "꿀팁, 교통",
-   "text": "송년회 막차 총정리: Night Luas · 심야 열차 · Nitelink 날짜와 시간",
-   "img": "images/insta/18019201095002400.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18654841897050116",
-   "url": "https://www.instagram.com/p/Dgxq6c5jUBe/",
-   "kind": "album",
-   "date": "2026-12-10",
-   "cat": "리콜, 가전",
-   "text": "Hoover·Candy·Haier 빌트인 건조기 12개 모델, 사용 중지 권고",
-   "img": "images/insta/18654841897050116.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18135194575889554",
-   "url": "https://www.instagram.com/p/Dgxd_owDRBu/",
-   "kind": "album",
-   "date": "2026-12-10",
-   "cat": "",
-   "text": "[교통, 시골버스 TFI Local Link, 이제 모든 노선에서 카드·폰으로 탭",
-   "img": "images/insta/18135194575889554.jpg",
    "w": 600,
    "h": 800
   }
