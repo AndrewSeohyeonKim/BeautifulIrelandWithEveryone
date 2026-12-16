@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-16T01:12:59+00:00",
+ "updated": "2026-12-16T12:26:51+00:00",
  "profile": "https://www.instagram.com/ireland.sosik/",
  "posts": [
+  {
+   "id": "17939026245224374",
+   "url": "https://www.instagram.com/p/DhAjy-djXrM/",
+   "kind": "album",
+   "date": "2026-12-16",
+   "cat": "축제, 크리스마스",
+   "text": "더블린 시내 크리스마스 구유 두 곳, 하루에 같이 보기",
+   "img": "images/insta/17939026245224374.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "18051050903843098",
+   "url": "https://www.instagram.com/p/DhAbc3Ljd8h/",
+   "kind": "album",
+   "date": "2026-12-16",
+   "cat": "뉴스, 더블린",
+   "text": "더블린 시내 ‘안전 요원’ 1년 시범, 어디서 무엇을 하나",
+   "img": "images/insta/18051050903843098.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "18149119891593552",
+   "url": "https://www.instagram.com/p/DhAOSSgjb2p/",
+   "kind": "album",
+   "date": "2026-12-16",
+   "cat": "뉴스, 항공",
+   "text": "Aer Lingus 승무원·사무직, 12월 23일 12시간 파업",
+   "img": "images/insta/18149119891593552.jpg",
+   "w": 600,
+   "h": 800
+  },
   {
    "id": "17960823075278547",
    "url": "https://www.instagram.com/p/Dg-ybJYDe74/",
@@ -78,39 +111,6 @@
    "img": "images/insta/18216400375364805.jpg",
    "w": 600,
    "h": 800
-  },
-  {
-   "id": "18157807936546955",
-   "url": "https://www.instagram.com/reel/Dg7WTSnNJzv/",
-   "kind": "video",
-   "date": "2026-12-14",
-   "cat": "공지, 채널",
-   "text": "소식이와 칩스를 소개합니다",
-   "img": "images/insta/18157807936546955.jpg",
-   "w": 600,
-   "h": 1067
-  },
-  {
-   "id": "17909756277353855",
-   "url": "https://www.instagram.com/p/Dg7VQ7HjeWy/",
-   "kind": "album",
-   "date": "2026-12-14",
-   "cat": "공지, 채널",
-   "text": "아일랜드 소식에 새 친구 둘이 생겼습니다",
-   "img": "images/insta/17909756277353855.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18363984649175242",
-   "url": "https://www.instagram.com/reel/Dg5zvuyNGZS/",
-   "kind": "video",
-   "date": "2026-12-13",
-   "cat": "이모저모",
-   "text": "[12월 셋째 주] 아일랜드 이모저모",
-   "img": "images/insta/18363984649175242.jpg",
-   "w": 600,
-   "h": 1067
   }
  ]
 }
