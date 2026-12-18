@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-18T13:54:03+00:00",
+ "updated": "2026-12-18T18:55:45+00:00",
  "profile": "https://www.instagram.com/ireland.sosik/",
  "posts": [
+  {
+   "id": "18118804589162579",
+   "url": "https://www.instagram.com/p/DhGalDsDT6a/",
+   "kind": "album",
+   "date": "2026-12-18",
+   "cat": "뉴스, 교통",
+   "text": "버스·Luas·DART 요금, 1월부터 성인 평균 15% 오릅니다",
+   "img": "images/insta/18118804589162579.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "17983215354153495",
+   "url": "https://www.instagram.com/p/DhGShL1pLS3/",
+   "kind": "album",
+   "date": "2026-12-18",
+   "cat": "생활, 머니",
+   "text": "ECB가 금리를 또 0.25%p 올렸어요. 트래커 대출 상환액이 오릅니다",
+   "img": "images/insta/17983215354153495.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "18031941182924151",
+   "url": "https://www.instagram.com/p/DhGGGuHDe-M/",
+   "kind": "album",
+   "date": "2026-12-18",
+   "cat": "뉴스, 항공",
+   "text": "Aer Lingus 23일 · 26일 파업이 철회됐어요, 항공편은 예정대로 뜹니다",
+   "img": "images/insta/18031941182924151.jpg",
+   "w": 600,
+   "h": 800
+  },
   {
    "id": "18131583748659594",
    "url": "https://www.instagram.com/p/DhFxVsFjVHQ/",
@@ -76,39 +109,6 @@
    "cat": "뉴스, 스포츠",
    "text": "유로 2028 예선, 아일랜드 B조와 6경기 일정",
    "img": "images/insta/18289886530288312.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "17923860072465745",
-   "url": "https://www.instagram.com/p/DhArkK_DaT6/",
-   "kind": "album",
-   "date": "2026-12-16",
-   "cat": "뉴스, 경제",
-   "text": "11월 물가 4.2%, 기름값과 집세는 아직 높습니다",
-   "img": "images/insta/17923860072465745.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "17939026245224374",
-   "url": "https://www.instagram.com/p/DhAjy-djXrM/",
-   "kind": "album",
-   "date": "2026-12-16",
-   "cat": "축제, 크리스마스",
-   "text": "더블린 시내 크리스마스 구유 두 곳, 하루에 같이 보기",
-   "img": "images/insta/17939026245224374.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18051050903843098",
-   "url": "https://www.instagram.com/p/DhAbc3Ljd8h/",
-   "kind": "album",
-   "date": "2026-12-16",
-   "cat": "뉴스, 더블린",
-   "text": "더블린 시내 ‘안전 요원’ 1년 시범, 어디서 무엇을 하나",
-   "img": "images/insta/18051050903843098.jpg",
    "w": 600,
    "h": 800
   }
