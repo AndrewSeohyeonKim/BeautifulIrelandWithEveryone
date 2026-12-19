@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-19T14:12:07+00:00",
+ "updated": "2026-12-19T18:27:48+00:00",
  "profile": "https://www.instagram.com/ireland.sosik/",
  "posts": [
+  {
+   "id": "18089537849366567",
+   "url": "https://www.instagram.com/p/DhIsVXqpJHo/",
+   "kind": "album",
+   "date": "2026-12-19",
+   "cat": "생활, 머니",
+   "text": "1월부터 오르는 것 두 가지, 전기·가스와 Expressway 버스",
+   "img": "images/insta/18089537849366567.jpg",
+   "w": 600,
+   "h": 800
+  },
   {
    "id": "17954548254360921",
    "url": "https://www.instagram.com/p/DhIS5K-jdZk/",
@@ -98,17 +109,6 @@
    "cat": "뉴스, 사기",
    "text": "과속 벌금을 온라인으로 내라는 메일, 가짜입니다",
    "img": "images/insta/18179441266401546.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18138261088789183",
-   "url": "https://www.instagram.com/p/DhDoVO6jT7y/",
-   "kind": "album",
-   "date": "2026-12-17",
-   "cat": "리콜, 안전",
-   "text": "Lidl 프로틴바 4종 회수 중, 땅콩·견과 알레르기가 있다면 확인해 주세요",
-   "img": "images/insta/18138261088789183.jpg",
    "w": 600,
    "h": 800
   }
