@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-19T18:27:48+00:00",
+ "updated": "2026-12-19T22:10:23+00:00",
  "profile": "https://www.instagram.com/ireland.sosik/",
  "posts": [
+  {
+   "id": "18668003482031117",
+   "url": "https://www.instagram.com/p/DhJNmk3DVZR/",
+   "kind": "album",
+   "date": "2026-12-19",
+   "cat": "뉴스, 건강",
+   "text": "12월 17일부터 니코틴 파우치를 18세 미만에게 팔 수 없어요, 일회용 전자담배는 1월 24일부터 판매…",
+   "img": "images/insta/18668003482031117.jpg",
+   "w": 600,
+   "h": 800
+  },
   {
    "id": "18089537849366567",
    "url": "https://www.instagram.com/p/DhIsVXqpJHo/",
@@ -98,17 +109,6 @@
    "cat": "뉴스, 사기",
    "text": "Brown Thomas · Arnotts에서 산 적이 있다면, 주문 얘기를 하는 연락을 먼저 의심해 주세요",
    "img": "images/insta/18131583748659594.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18179441266401546",
-   "url": "https://www.instagram.com/p/DhD8rPDDS6S/",
-   "kind": "album",
-   "date": "2026-12-17",
-   "cat": "뉴스, 사기",
-   "text": "과속 벌금을 온라인으로 내라는 메일, 가짜입니다",
-   "img": "images/insta/18179441266401546.jpg",
    "w": 600,
    "h": 800
   }
