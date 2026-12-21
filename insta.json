@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-20T13:20:38+00:00",
+ "updated": "2026-12-21T18:58:27+00:00",
  "profile": "https://www.instagram.com/ireland.sosik/",
  "posts": [
+  {
+   "id": "18121778234038967",
+   "url": "https://www.instagram.com/p/DhNwm5QDQWJ/",
+   "kind": "album",
+   "date": "2026-12-21",
+   "cat": "꿀팁, 교통",
+   "text": "성탄 · 연말 대중교통 운행표: 12월 24일부터 1월 1일까지 날짜별로",
+   "img": "images/insta/18121778234038967.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "18114606574910947",
+   "url": "https://www.instagram.com/p/DhNWibqjchn/",
+   "kind": "album",
+   "date": "2026-12-21",
+   "cat": "뉴스, 머니",
+   "text": "공공부문 임금안이 12월 18일 비준됐습니다 · 33개월 동안 9.75%, 소급분은 빠르면 1월 급여에",
+   "img": "images/insta/18114606574910947.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "18006386901101958",
+   "url": "https://www.instagram.com/p/DhNHO2OjegB/",
+   "kind": "album",
+   "date": "2026-12-21",
+   "cat": "꿀팁",
+   "text": "빈 페트병과 캔, 보증금 돌려받는 법",
+   "img": "images/insta/18006386901101958.jpg",
+   "w": 600,
+   "h": 800
+  },
   {
    "id": "17876368548645555",
    "url": "https://www.instagram.com/reel/DhKyCOvNT65/",
@@ -76,39 +109,6 @@
    "cat": "생활, 머니",
    "text": "기름값은 내렸지만 유류세 인하는 2월 말부터 기존으로 돌아갑니다",
    "img": "images/insta/18122619223804803.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18118804589162579",
-   "url": "https://www.instagram.com/p/DhGalDsDT6a/",
-   "kind": "album",
-   "date": "2026-12-18",
-   "cat": "뉴스, 교통",
-   "text": "버스·Luas·DART 요금, 1월부터 성인 평균 15% 오릅니다",
-   "img": "images/insta/18118804589162579.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "17983215354153495",
-   "url": "https://www.instagram.com/p/DhGShL1pLS3/",
-   "kind": "album",
-   "date": "2026-12-18",
-   "cat": "생활, 머니",
-   "text": "ECB가 금리를 또 0.25%p 올렸어요. 트래커 대출 상환액이 오릅니다",
-   "img": "images/insta/17983215354153495.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18031941182924151",
-   "url": "https://www.instagram.com/p/DhGGGuHDe-M/",
-   "kind": "album",
-   "date": "2026-12-18",
-   "cat": "뉴스, 항공",
-   "text": "Aer Lingus 23일 · 26일 파업이 철회됐어요, 항공편은 예정대로 뜹니다",
-   "img": "images/insta/18031941182924151.jpg",
    "w": 600,
    "h": 800
   }
