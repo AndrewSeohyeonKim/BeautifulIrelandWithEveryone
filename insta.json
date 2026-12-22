@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-21T18:58:27+00:00",
+ "updated": "2026-12-22T16:47:16+00:00",
  "profile": "https://www.instagram.com/ireland.sosik/",
  "posts": [
+  {
+   "id": "18119415283850134",
+   "url": "https://www.instagram.com/p/DhQdgacjX77/",
+   "kind": "album",
+   "date": "2026-12-22",
+   "cat": "뉴스, 지역",
+   "text": "ALSAA가 문을 닫은 이유, 안전점검보고서가 나왔습니다",
+   "img": "images/insta/18119415283850134.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "18090283430325323",
+   "url": "https://www.instagram.com/p/DhQUkk2DeJi/",
+   "kind": "album",
+   "date": "2026-12-22",
+   "cat": "뉴스, 항공",
+   "text": "더블린 공항 이용료 상한, 2027년에 14.5% 내려갑니다 · Ryanair는 더블린 새 노선 8개 발표",
+   "img": "images/insta/18090283430325323.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "18104318477090204",
+   "url": "https://www.instagram.com/p/DhQIwbmjbwv/",
+   "kind": "album",
+   "date": "2026-12-22",
+   "cat": "생활, 머니",
+   "text": "운전 시험·NCT 재검 수수료, 1월 1일부터 오릅니다",
+   "img": "images/insta/18104318477090204.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "18024483782953542",
+   "url": "https://www.instagram.com/p/DhP1d2ekqKm/",
+   "kind": "album",
+   "date": "2026-12-22",
+   "cat": "이벤트, 자선",
+   "text": "성탄 이브 Grafton Street 자선 버스킹, 올해는 Glen Hansard를 기리는 무대입니다 ·…",
+   "img": "images/insta/18024483782953542.jpg",
+   "w": 600,
+   "h": 800
+  },
   {
    "id": "18121778234038967",
    "url": "https://www.instagram.com/p/DhNwm5QDQWJ/",
@@ -65,50 +109,6 @@
    "cat": "생활, 머니",
    "text": "1월부터 오르는 것 두 가지, 전기·가스와 Expressway 버스",
    "img": "images/insta/18089537849366567.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "17954548254360921",
-   "url": "https://www.instagram.com/p/DhIS5K-jdZk/",
-   "kind": "album",
-   "date": "2026-12-19",
-   "cat": "뉴스, 비자",
-   "text": "학생 비자 거절률 44%, 비자 면제국 한국 학생은 어떻게 다를까",
-   "img": "images/insta/17954548254360921.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18032565527701165",
-   "url": "https://www.instagram.com/p/DhIMCMVDXp-/",
-   "kind": "album",
-   "date": "2026-12-19",
-   "cat": "이벤트, 주말",
-   "text": "성탄 전 마지막 주말, 더블린에서 갈 곳: The Snowman 라이브 연주 · 성 패트릭 대성당 캐럴…",
-   "img": "images/insta/18032565527701165.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18141884284641387",
-   "url": "https://www.instagram.com/p/DhG1Nh0De3J/",
-   "kind": "album",
-   "date": "2026-12-18",
-   "cat": "꿀팁, 세금",
-   "text": "2022년에 아일랜드에서 일했다면, 그해 세금 환급 신청은 12월 31일이 마지막이에요",
-   "img": "images/insta/18141884284641387.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18122619223804803",
-   "url": "https://www.instagram.com/p/DhGn917DSxB/",
-   "kind": "album",
-   "date": "2026-12-18",
-   "cat": "생활, 머니",
-   "text": "기름값은 내렸지만 유류세 인하는 2월 말부터 기존으로 돌아갑니다",
-   "img": "images/insta/18122619223804803.jpg",
    "w": 600,
    "h": 800
   }
