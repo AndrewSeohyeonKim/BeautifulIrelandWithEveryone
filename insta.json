@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-22T16:47:16+00:00",
+ "updated": "2026-12-23T17:18:18+00:00",
  "profile": "https://www.instagram.com/ireland.sosik/",
  "posts": [
+  {
+   "id": "17920211808471357",
+   "url": "https://www.instagram.com/p/DhS4YWPkpxn/",
+   "kind": "album",
+   "date": "2026-12-23",
+   "cat": "생활, 머니",
+   "text": "2027년 전기차 구매 계획이 있다면, 보조금과 세금 정리",
+   "img": "images/insta/17920211808471357.jpg",
+   "w": 600,
+   "h": 800
+  },
+  {
+   "id": "17961578634279625",
+   "url": "https://www.instagram.com/p/DhSrm65knj2/",
+   "kind": "album",
+   "date": "2026-12-23",
+   "cat": "정책, 비자",
+   "text": "아일랜드 IRP 갱신 중 출국 → 만료일 전에 신청했다면 1월 31일까지 재입국 가능",
+   "img": "images/insta/17961578634279625.jpg",
+   "w": 600,
+   "h": 800
+  },
   {
    "id": "18119415283850134",
    "url": "https://www.instagram.com/p/DhQdgacjX77/",
@@ -89,28 +111,6 @@
    "img": "images/insta/17876368548645555.jpg",
    "w": 600,
    "h": 1067
-  },
-  {
-   "id": "18668003482031117",
-   "url": "https://www.instagram.com/p/DhJNmk3DVZR/",
-   "kind": "album",
-   "date": "2026-12-19",
-   "cat": "뉴스, 건강",
-   "text": "12월 17일부터 니코틴 파우치를 18세 미만에게 팔 수 없어요, 일회용 전자담배는 1월 24일부터 판매…",
-   "img": "images/insta/18668003482031117.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18089537849366567",
-   "url": "https://www.instagram.com/p/DhIsVXqpJHo/",
-   "kind": "album",
-   "date": "2026-12-19",
-   "cat": "생활, 머니",
-   "text": "1월부터 오르는 것 두 가지, 전기·가스와 Expressway 버스",
-   "img": "images/insta/18089537849366567.jpg",
-   "w": 600,
-   "h": 800
   }
  ]
 }
