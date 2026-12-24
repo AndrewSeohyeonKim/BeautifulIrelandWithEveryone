@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-24T10:37:24+00:00",
+ "updated": "2026-12-24T17:45:33+00:00",
  "profile": "https://www.instagram.com/ireland.sosik/",
  "posts": [
+  {
+   "id": "18091854977710680",
+   "url": "https://www.instagram.com/reel/DhVuxFBygnK/",
+   "kind": "video",
+   "date": "2026-12-24",
+   "cat": "공지",
+   "text": "창가의 촛불과 함께, 소식이와 칩스가 전하는 성탄 인사",
+   "img": "images/insta/18091854977710680.jpg",
+   "w": 600,
+   "h": 1067
+  },
+  {
+   "id": "18122767489802115",
+   "url": "https://www.instagram.com/p/DhVbpjokrpQ/",
+   "kind": "album",
+   "date": "2026-12-24",
+   "cat": "뉴스, 이민·비자",
+   "text": "아일랜드 어학연수 등록 전 → 공식 목록 두 개와 환불 규정부터 확인",
+   "img": "images/insta/18122767489802115.jpg",
+   "w": 600,
+   "h": 800
+  },
   {
    "id": "18134014675977450",
    "url": "https://www.instagram.com/p/DhUjjcBkszk/",
@@ -87,28 +109,6 @@
    "cat": "꿀팁, 교통",
    "text": "성탄 · 연말 대중교통 운행표: 12월 24일부터 1월 1일까지 날짜별로",
    "img": "images/insta/18121778234038967.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18114606574910947",
-   "url": "https://www.instagram.com/p/DhNWibqjchn/",
-   "kind": "album",
-   "date": "2026-12-21",
-   "cat": "뉴스, 머니",
-   "text": "공공부문 임금안이 12월 18일 비준됐습니다 · 33개월 동안 9.75%, 소급분은 빠르면 1월 급여에",
-   "img": "images/insta/18114606574910947.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18006386901101958",
-   "url": "https://www.instagram.com/p/DhNHO2OjegB/",
-   "kind": "album",
-   "date": "2026-12-21",
-   "cat": "꿀팁",
-   "text": "빈 페트병과 캔, 보증금 돌려받는 법",
-   "img": "images/insta/18006386901101958.jpg",
    "w": 600,
    "h": 800
   }
