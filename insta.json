@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-23T17:18:18+00:00",
+ "updated": "2026-12-24T10:37:24+00:00",
  "profile": "https://www.instagram.com/ireland.sosik/",
  "posts": [
+  {
+   "id": "18134014675977450",
+   "url": "https://www.instagram.com/p/DhUjjcBkszk/",
+   "kind": "album",
+   "date": "2026-12-24",
+   "cat": "꿀팁",
+   "text": "더블린 크리스마스 트리와 포장지, 버리는 곳이 다릅니다",
+   "img": "images/insta/18134014675977450.jpg",
+   "w": 600,
+   "h": 800
+  },
   {
    "id": "17920211808471357",
    "url": "https://www.instagram.com/p/DhS4YWPkpxn/",
@@ -100,17 +111,6 @@
    "img": "images/insta/18006386901101958.jpg",
    "w": 600,
    "h": 800
-  },
-  {
-   "id": "17876368548645555",
-   "url": "https://www.instagram.com/reel/DhKyCOvNT65/",
-   "kind": "video",
-   "date": "2026-12-20",
-   "cat": "이모저모",
-   "text": "[12월 넷째 주] 아일랜드 이모저모",
-   "img": "images/insta/17876368548645555.jpg",
-   "w": 600,
-   "h": 1067
   }
  ]
 }
