@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-29T18:02:49+00:00",
+ "updated": "2026-12-30T15:12:32+00:00",
  "profile": "https://www.instagram.com/ireland.sosik/",
  "posts": [
+  {
+   "id": "18132057271906456",
+   "url": "https://www.instagram.com/p/Dhkbw7EEkOP/",
+   "kind": "album",
+   "date": "2026-12-30",
+   "cat": "정책, 비자",
+   "text": "1월 5일부터 아일랜드에서 ETA 없이 영국 · 북아일랜드로 가면 자동 체류 허가를 받지 못합니다(거주자…",
+   "img": "images/insta/18132057271906456.jpg",
+   "w": 600,
+   "h": 800
+  },
   {
    "id": "18174754393463712",
    "url": "https://www.instagram.com/p/Dhilff-EipX/",
@@ -98,17 +109,6 @@
    "cat": "뉴스, 항공",
    "text": "더블린 공항 이용료 상한, 2027년에 14.5% 내려갑니다 · Ryanair는 더블린 새 노선 8개 발표",
    "img": "images/insta/18090283430325323.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18104318477090204",
-   "url": "https://www.instagram.com/p/DhQIwbmjbwv/",
-   "kind": "album",
-   "date": "2026-12-22",
-   "cat": "생활, 머니",
-   "text": "운전 시험·NCT 재검 수수료, 1월 1일부터 오릅니다",
-   "img": "images/insta/18104318477090204.jpg",
    "w": 600,
    "h": 800
   }
