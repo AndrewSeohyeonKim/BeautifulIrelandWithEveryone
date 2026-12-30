@@ -36,7 +36,9 @@
       entry.target.classList.add('in-view');
       io.unobserve(entry.target);
     });
-  }, { threshold: 0.08, rootMargin: '0px 0px -60px 0px' });
+    // threshold 는 0 이어야 한다. 비율(예: 0.08)로 두면 화면보다 훨씬 긴 구역은 그 비율이 한 화면에
+    // 들어갈 수 없어 끝까지 나타나지 않는다 (휴대폰에서 이용약관 본문이 비어 보이던 문제, 2026-12-30)
+  }, { threshold: 0, rootMargin: '0px 0px -60px 0px' });
 
   targets.forEach(function (el) {
     // 첫 화면에 이미 들어와 있는 요소는 관찰 없이 바로 표시 — 새로고침 시 깜빡임 방지
@@ -186,7 +188,7 @@ window.inquireGeneral = function () {
   copyAndOpenKakao([
     '안녕하세요! Andrew의 아일랜드 동행 문의드립니다.',
     '🛎️ 관심 있는 서비스:',
-    '   ☐ 공항 픽업·드랍',
+    '   ☐ 공항 픽업·샌딩',
     '   ☐ 당일 로드트립',
     '   ☐ 이사 (간단 이사·전체 이사)',
     '   ☐ 성지순례·피정',
@@ -613,7 +615,7 @@ window.inquireMusic = function () {
   var label = document.getElementById('ask-people-label');
   var people = 2;
   var SVC = {
-    airport:    { name: '공항 픽업·드랍', unit: '인원', min: 1, max: 6, extra: '도착 픽업/출발 드랍: \n항공편명: \n숙소 주소: \n캐리어 수: ', hint: '도착 픽업인지 출발 드랍인지, 항공편명과 숙소 주소를 함께 보내 주시면 금액을 바로 안내합니다.' },
+    airport:    { name: '공항 픽업·샌딩', unit: '인원', min: 1, max: 6, extra: '도착 픽업/출발 샌딩: \n항공편명: \n숙소 주소: \n캐리어 수: ', hint: '도착 픽업인지 출발 샌딩인지, 항공편명과 숙소 주소를 함께 보내 주시면 금액을 바로 안내합니다.' },
     tour:       { name: '당일 로드트립', unit: '인원', min: 1, max: 6, extra: '가고 싶은 코스: ', hint: '가고 싶은 코스 이름을 함께 적어 주세요. 1~2인은 모집 일정 합류도 가능합니다.' },
     moving:     { name: '이사', unit: '작업 인원', min: 1, max: 2, extra: '출발지: \n도착지: \n짐의 양: \n층수·엘리베이터: ', hint: '출발지와 도착지, 짐의 양(캐리어·박스 수, 가구), 층수와 엘리베이터 여부를 함께 적어 주세요.' },
     pilgrimage: { name: '성지순례·피정', unit: '인원', min: 1, max: 6, extra: '가고 싶은 성지·미사 일정: ', hint: '가고 싶은 성지나 원하시는 미사 시간이 있으면 함께 적어 주세요.' },

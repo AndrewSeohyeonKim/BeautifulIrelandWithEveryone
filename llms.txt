@@ -4,7 +4,7 @@
 
 ## 핵심
 - 대표 상호: Andrew의 아일랜드 동행 (영어 별칭: Beautiful Ireland with Everyone)
-- 언어: 한국어 / 차량: 7인승 MPV / 형태: 프라이빗 진행 + 코스 커스텀 (로드트립 도어투도어 픽업·드랍은 각 1인 €5 추가 옵션)
+- 언어: 한국어 / 차량: 7인승 MPV / 형태: 프라이빗 진행 + 코스 커스텀 (로드트립 도어투도어 픽업·샌딩은 각 1인 €5 추가 옵션)
 - 연락: 카카오톡 오픈채팅 https://open.kakao.com/o/suSTEFsi · 인스타그램 DM https://www.instagram.com/ireland.sosik/ · 이메일 sby05034@gmail.com
 - 사이트: https://irelanddonghaeng.com/
 - 전체 가격표(기계 판독용): https://irelanddonghaeng.com/pricing.md
@@ -20,7 +20,7 @@
 ## 주요 페이지
 - 홈 · 자주 묻는 질문 11개: https://irelanddonghaeng.com/
 - 당일치기 로드트립 22코스 · 가격 계산기: https://irelanddonghaeng.com/services/tours.html
-- 더블린 공항 픽업·드랍 · 가격 계산기: https://irelanddonghaeng.com/services/airport.html
+- 더블린 공항 픽업·샌딩 · 가격 계산기: https://irelanddonghaeng.com/services/airport.html
 - 이사 (간단 이사·전체 이사) · 가격 계산기: https://irelanddonghaeng.com/services/moving.html
 - 가톨릭 성지순례·피정 6개 프로그램: https://irelanddonghaeng.com/services/pilgrimage.html
 - 맞춤 여행·장기 여행·통역 동행: https://irelanddonghaeng.com/services/custom.html
@@ -38,7 +38,7 @@
 ## 공항 픽업 가격 (거리당 정찰, 톨비 포함, 공항 주차비 별도)
 - 0–10km €40 / 10–50km 구간 초과 1km당 €1.5 / 50km 초과분 1km당 €0.8
 - 예시: 13km ≈ €45 · 24km ≈ €61 · 30km ≈ €70 · 50km ≈ €100
-- 추가: 도착 픽업 공항 주차비 +€5(항상, 출발 드랍은 주차비 없음) · 야간 23–06시 +€10 · 5–6인 +€10 · 캐리어 5개 이상 +€5 · 도착 게이트 마중 +€5 · 출발 체크인 동행 +€10 · 시내권 경유지 1곳당 +€10
+- 추가: 도착 픽업 공항 주차비 +€5(항상, 출발 샌딩은 주차비 없음) · 야간 23–06시 +€10 · 5–6인 +€10 · 캐리어 5개 이상 +€5 · 도착 게이트 마중 +€5 · 출발 체크인 동행 +€10 · 시내권 경유지 1곳당 +€10
 - 최종 금액은 실제 주소 기준 구글맵 주행거리로 확정
 
 ## 이사·운송 가격 (거리당 정찰, 톨비·주차비는 발생하면 실비로 따로 받음)
@@ -74,7 +74,7 @@
 
 ## 서비스
 - 당일치기 한국어 프라이빗 로드트립 (22개 코스, 5인 기준 1인 €35부터 · 4인 기준 €40부터)
-- 공항 픽업·드랍 (€40부터, 거리당 정찰·톨비 포함, 공항 주차비 별도 — 도착 픽업 €5)
+- 공항 픽업·샌딩 (€40부터, 거리당 정찰·톨비 포함, 공항 주차비 별도 — 도착 픽업 €5)
 - 이사: 간단 이사 €40부터 · 전체 이사 €80부터 (거리당 정찰). 가구 픽업·물건 운송도 문의 가능
 - 아일랜드 가톨릭 성지순례·피정 (6개 프로그램, 문의 · 1:1 견적)
 - 커스텀·장기 여행, 통역·현지 코디네이션, 기자단·취재 동행 (문의)
