@@ -729,6 +729,9 @@ footer.contact .ft-lead { color: rgba(255,255,255,0.78); line-height: 1.75; max-
 .ft-brand .ft-logo svg { color: var(--accent-soft); }
 .ft-brand .ft-logo small { font-size: 10.5px; letter-spacing: 0.04em; color: rgba(255,255,255,0.6); display: block; }
 .ft-brand p { font-size: 14px; line-height: 1.75; color: rgba(255,255,255,0.66); max-width: 26em; }
+/* 모토 한 줄 (2026-12-31) — 로고 아래, 소개 문단 위. 색은 푸터 글자색 그대로 */
+.ft-brand .ft-motto { font-size: 15px; font-weight: 500; line-height: 1.5; color: #fff; margin: 0 0 10px; }
+.ft-brand .ft-motto [lang="en"] { display: block; font-size: 12.5px; font-weight: 400; letter-spacing: 0.02em; color: rgba(255,255,255,0.6); margin-top: 2px; }
 .ft-col h3 { font-size: 13.5px; font-weight: 700; color: var(--accent); letter-spacing: 0.02em; margin-bottom: 12px; }
 .ft-col ul { list-style: none; display: grid; gap: 2px; }
 .ft-col a { white-space: nowrap; display: inline-flex; align-items: center; min-height: 34px; font-size: 14.5px; color: rgba(255,255,255,0.78); text-decoration: none; }
