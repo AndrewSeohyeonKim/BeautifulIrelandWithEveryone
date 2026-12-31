@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-30T21:25:24+00:00",
+ "updated": "2026-12-31T18:46:52+00:00",
  "profile": "https://www.instagram.com/ireland.sosik/",
  "posts": [
+  {
+   "id": "17910731316350214",
+   "url": "https://www.instagram.com/p/Dhn3U-QEhSq/",
+   "kind": "album",
+   "date": "2026-12-31",
+   "cat": "QnA",
+   "text": "아일랜드 수돗물, 끓이지 않고 마셔도 됩니다",
+   "img": "images/insta/17910731316350214.jpg",
+   "w": 600,
+   "h": 800
+  },
   {
    "id": "18282039340305440",
    "url": "https://www.instagram.com/p/DhlQ_OEkul8/",
@@ -98,17 +109,6 @@
    "cat": "정책, 비자",
    "text": "아일랜드 IRP 갱신 중 출국 → 만료일 전에 신청했다면 1월 31일까지 재입국 가능",
    "img": "images/insta/17961578634279625.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18119415283850134",
-   "url": "https://www.instagram.com/p/DhQdgacjX77/",
-   "kind": "album",
-   "date": "2026-12-22",
-   "cat": "뉴스, 지역",
-   "text": "ALSAA가 문을 닫은 이유, 안전점검보고서가 나왔습니다",
-   "img": "images/insta/18119415283850134.jpg",
    "w": 600,
    "h": 800
   }
