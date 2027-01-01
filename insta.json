@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-31T18:46:52+00:00",
+ "updated": "2027-01-01T00:37:00+00:00",
  "profile": "https://www.instagram.com/ireland.sosik/",
  "posts": [
+  {
+   "id": "18125300125766307",
+   "url": "https://www.instagram.com/reel/Dhoe6ItSSO0/",
+   "kind": "video",
+   "date": "2027-01-01",
+   "cat": "",
+   "text": "Athbhliain faoi mhaise daoibh! 새해 복 많이 받으세요.",
+   "img": "images/insta/18125300125766307.jpg",
+   "w": 600,
+   "h": 1067
+  },
+  {
+   "id": "18114192962343790",
+   "url": "https://www.instagram.com/p/DhoKq_9Ei7G/",
+   "kind": "album",
+   "date": "2026-12-31",
+   "cat": "정책, 비자",
+   "text": "아일랜드 시민권 신청 9~11월 20,416건, 거주 8년 법안은 아직 시행 전입니다",
+   "img": "images/insta/18114192962343790.jpg",
+   "w": 600,
+   "h": 800
+  },
   {
    "id": "17910731316350214",
    "url": "https://www.instagram.com/p/Dhn3U-QEhSq/",
@@ -87,28 +109,6 @@
    "cat": "꿀팁",
    "text": "더블린 크리스마스 트리와 포장지, 버리는 곳이 다릅니다",
    "img": "images/insta/18134014675977450.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "17920211808471357",
-   "url": "https://www.instagram.com/p/DhS4YWPkpxn/",
-   "kind": "album",
-   "date": "2026-12-23",
-   "cat": "생활, 머니",
-   "text": "2027년 전기차 구매 계획이 있다면, 보조금과 세금 정리",
-   "img": "images/insta/17920211808471357.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "17961578634279625",
-   "url": "https://www.instagram.com/p/DhSrm65knj2/",
-   "kind": "album",
-   "date": "2026-12-23",
-   "cat": "정책, 비자",
-   "text": "아일랜드 IRP 갱신 중 출국 → 만료일 전에 신청했다면 1월 31일까지 재입국 가능",
-   "img": "images/insta/17961578634279625.jpg",
    "w": 600,
    "h": 800
   }
