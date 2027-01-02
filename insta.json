@@ -1,7 +1,18 @@
 {
- "updated": "2027-01-01T00:37:00+00:00",
+ "updated": "2027-01-02T14:29:25+00:00",
  "profile": "https://www.instagram.com/ireland.sosik/",
  "posts": [
+  {
+   "id": "17881559163585707",
+   "url": "https://www.instagram.com/p/Dhr3N3nEnd6/",
+   "kind": "album",
+   "date": "2027-01-02",
+   "cat": "기상",
+   "text": "아일랜드 전국에 빙판과 서리 기상 주의보, 1월 4일(월) 아침 6시까지입니다",
+   "img": "images/insta/17881559163585707.jpg",
+   "w": 600,
+   "h": 800
+  },
   {
    "id": "18125300125766307",
    "url": "https://www.instagram.com/reel/Dhoe6ItSSO0/",
@@ -98,17 +109,6 @@
    "cat": "뉴스, 이민·비자",
    "text": "아일랜드 어학연수 등록 전 → 공식 목록 두 개와 환불 규정부터 확인",
    "img": "images/insta/18122767489802115.jpg",
-   "w": 600,
-   "h": 800
-  },
-  {
-   "id": "18134014675977450",
-   "url": "https://www.instagram.com/p/DhUjjcBkszk/",
-   "kind": "album",
-   "date": "2026-12-24",
-   "cat": "꿀팁",
-   "text": "더블린 크리스마스 트리와 포장지, 버리는 곳이 다릅니다",
-   "img": "images/insta/18134014675977450.jpg",
    "w": 600,
    "h": 800
   }
